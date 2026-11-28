@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these dataset manifests or protocols, please cite the DeltaMark V1 manuscript."
+title: "Multi-Scale Residual Generation for High-Fidelity Short-Text Invisible Image Watermarking"
+authors:
+  - family-names: Chen
+    given-names: Shishuo
+  - family-names: Li
+    given-names: Binyu
+  - family-names: Meng
+    given-names: Jiayi
+  - family-names: Yun
+    given-names: Jiya
+  - family-names: Mei
+    given-names: Zengyi
+  - family-names: Wang
+    given-names: Chengyu
+type: dataset
